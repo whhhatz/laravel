@@ -2278,3 +2278,12 @@ Toul svay prey, [{\"id\":\"fir-knit\",\"size\":\"S\",\"qty\":1,\"name\":\"Fir Ca
 #55 C:/wamp64/www/Nightloom-Christmas/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(23): require_once('C://wamp64//www//N...')
 #56 {main}
 "} 
+[2026-12-06 01:47:17] local.ERROR: Command "tinker" is not defined. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\CommandNotFoundException(code: 0): Command \"tinker\" is not defined. at C:/wamp64/www/Nightloom-Christmas/vendor/symfony/console/Application.php:760)
+[stacktrace]
+#0 C:/wamp64/www/Nightloom-Christmas/vendor/symfony/console/Application.php(299): Symfony/Component/Console/Application->find('tinker')
+#1 C:/wamp64/www/Nightloom-Christmas/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#2 C:/wamp64/www/Nightloom-Christmas/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(209): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#3 C:/wamp64/www/Nightloom-Christmas/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1243): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#4 C:/wamp64/www/Nightloom-Christmas/artisan(4): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#5 {main}
+"} 

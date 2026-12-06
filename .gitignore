@@ -1,0 +1,10 @@
+/vendor
+.env
+/database/database.sqlite
+/storage/app/private/*
+/storage/framework/sessions/*
+/storage/framework/cache/data/*
+/storage/framework/views/*
+/storage/logs/*
+/bootstrap/cache/*
+!.gitkeep
