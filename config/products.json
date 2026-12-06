@@ -1,0 +1,468 @@
+{
+  "holly-track": {
+    "name": "Holly Track Jacket",
+    "color": "Oxblood / ivory",
+    "category": "Outerwear",
+    "price": 5440,
+    "detail": "A cropped zip jacket with ivory piping that curves across the front and down the sleeves.",
+    "regular_price": 6800
+  },
+  "nova-jean": {
+    "name": "Silver Star Jean",
+    "color": "Washed black",
+    "category": "Denim",
+    "price": 5920,
+    "detail": "A wide black jean finished with silver star embroidery at the knees.",
+    "regular_price": 7400
+  },
+  "fir-knit": {
+    "name": "Fir Cable Knit",
+    "color": "Pine green",
+    "category": "Knitwear",
+    "price": 4720,
+    "detail": "Raised cable stitches run across a deep green crewneck with a ribbed hem.",
+    "regular_price": 5900
+  },
+  "snow-cargo": {
+    "name": "Snow Cargo",
+    "color": "Ivory",
+    "category": "Bottoms",
+    "price": 4960,
+    "detail": "A roomy ivory trouser with cargo pockets and a wide leg.",
+    "regular_price": 6200
+  },
+  "orbit-long": {
+    "name": "Orbit Longsleeve",
+    "color": "Pitch black",
+    "category": "Tees",
+    "detail": "A cropped jersey with textured sleeves, curved silver piping and a small star at the chest.",
+    "price": 4800
+  },
+  "relic-cargo": {
+    "name": "Relic Chain Jean",
+    "color": "Washed black",
+    "category": "Denim",
+    "detail": "Extra-wide cargo denim with angled pockets, faded thorn graphics and a silver hip chain.",
+    "price": 8600
+  },
+  "briar-zip": {
+    "name": "Briar Zip",
+    "color": "Ash gray",
+    "category": "Outerwear",
+    "detail": "A charcoal zip hoodie with thorn graphics across the front and distressed edges.",
+    "price": 6800
+  },
+  "arc-panel": {
+    "name": "Arc Panel Jean",
+    "color": "Washed indigo",
+    "category": "Denim",
+    "detail": "Curved panel seams and stitched stars follow the knees of this wide-leg jean.",
+    "price": 7400
+  },
+  "fray-knit": {
+    "name": "Fray Knit",
+    "color": "Ink black",
+    "category": "Knitwear",
+    "price": 5800,
+    "detail": "Dropped shoulders and an open, shredded hem give this black knit its uneven silhouette."
+  },
+  "ash-hood": {
+    "name": "Ash Hoodie",
+    "color": "Washed charcoal",
+    "category": "Outerwear",
+    "price": 6400,
+    "detail": "A faded charcoal pullover with a roomy hood, deep kangaroo pocket and a small red chest stitch."
+  },
+  "pale-barrel": {
+    "name": "Pale Barrel Jean",
+    "color": "Ice wash",
+    "category": "Denim",
+    "price": 7200,
+    "detail": "A pale wash highlights the curved leg. Wear it long with a slight break over your shoes."
+  },
+  "raw-blazer": {
+    "name": "Raw Edge Blazer",
+    "color": "Faded black",
+    "category": "Outerwear",
+    "price": 8800,
+    "detail": "Broad shoulders and a frayed hem give this black blazer a loose, unfinished line."
+  },
+  "flare": {
+    "name": "Ignition Denim",
+    "color": "Smoke black",
+    "category": "Denim",
+    "price": 7400,
+    "detail": "A loose straight leg with contrast flame stitching rising from a raw hem."
+  },
+  "signal-stripe-tee": {
+    "name": "Signal Stripe Tee",
+    "color": "Navy / cream",
+    "category": "Tees",
+    "price": 3200,
+    "detail": "Wide horizontal bands meet a clean crew neck."
+  },
+  "foundry-work-shirt": {
+    "name": "Foundry Work Shirt",
+    "color": "Chambray blue",
+    "category": "Shirts",
+    "price": 4900,
+    "detail": "A blue button front for wearing open or tucked in."
+  },
+  "freight-cargo": {
+    "name": "Freight Cargo",
+    "color": "Olive",
+    "category": "Bottoms",
+    "price": 6500,
+    "detail": "Side cargo pockets add volume through the leg."
+  },
+  "night-shift-bomber": {
+    "name": "Night Shift Bomber",
+    "color": "Olive",
+    "category": "Outerwear",
+    "price": 8200,
+    "detail": "An olive flight jacket with a ribbed waist."
+  },
+  "star": {
+    "name": "Static Tee",
+    "color": "Washed graphite",
+    "category": "Tees",
+    "price": 3600,
+    "detail": "A boxy washed tee with a fractured silver star printed across the chest."
+  },
+  "circuit-ringer-tee": {
+    "name": "Circuit Ringer Tee",
+    "color": "Ivory / oxblood",
+    "category": "Tees",
+    "price": 3000,
+    "detail": "Contrast bands frame the collar and sleeves of this fitted tee."
+  },
+  "market-camp-shirt": {
+    "name": "Market Camp Shirt",
+    "color": "Rust / cream",
+    "category": "Shirts",
+    "price": 4500,
+    "detail": "A geometric print runs across a short sleeve camp shirt."
+  },
+  "switchback-carpenter": {
+    "name": "Switchback Carpenter",
+    "color": "Tan",
+    "category": "Bottoms",
+    "price": 6400,
+    "detail": "Double-knee panels reinforce the workwear silhouette."
+  },
+  "rainline-shell": {
+    "name": "Rainline Shell",
+    "color": "Sunflower",
+    "category": "Outerwear",
+    "price": 7300,
+    "detail": "A bright hooded shell with a clean front closure."
+  },
+  "hood": {
+    "name": "Garage Zip",
+    "color": "Oxblood",
+    "category": "Outerwear",
+    "price": 6200,
+    "detail": "An oversized hood, split kangaroo pocket and exposed silver zipper in washed oxblood."
+  },
+  "market-pocket-tee": {
+    "name": "Market Pocket Tee",
+    "color": "Tobacco",
+    "category": "Tees",
+    "price": 2800,
+    "detail": "A single chest pocket breaks up the plain front."
+  },
+  "midnight-oxford": {
+    "name": "Midnight Oxford",
+    "color": "Black",
+    "category": "Shirts",
+    "price": 4800,
+    "detail": "A dark button-down with a neat pointed collar."
+  },
+  "orbit-track-pant": {
+    "name": "Orbit Track Pant",
+    "color": "Black / white",
+    "category": "Bottoms",
+    "price": 4700,
+    "detail": "A light stripe follows the outside of each black leg."
+  },
+  "pitlane-jacket": {
+    "name": "Pitlane Jacket",
+    "color": "Red / white",
+    "category": "Outerwear",
+    "price": 9500,
+    "detail": "Contrast panels trace the lines of this racing jacket."
+  },
+  "jacket": {
+    "name": "Service Jacket",
+    "color": "Washed black",
+    "category": "Outerwear",
+    "detail": "A boxy denim layer with a cropped hem, roomy sleeves and twin chest pockets.",
+    "price": 6800
+  },
+  "transit-raglan": {
+    "name": "Transit Raglan",
+    "color": "Gray / black",
+    "category": "Tees",
+    "price": 3800,
+    "detail": "Contrast raglan sleeves run from the neckline to the wrist."
+  },
+  "crosswalk-flannel": {
+    "name": "Crosswalk Flannel",
+    "color": "Red / gray",
+    "category": "Shirts",
+    "price": 5400,
+    "detail": "A plaid overshirt cut for layering over a tee."
+  },
+  "depot-chino": {
+    "name": "Depot Chino",
+    "color": "Tobacco",
+    "category": "Bottoms",
+    "price": 5200,
+    "detail": "Front pleats open into a relaxed tapered leg."
+  },
+  "depot-chore-coat": {
+    "name": "Depot Chore Coat",
+    "color": "Faded blue",
+    "category": "Outerwear",
+    "price": 7700,
+    "detail": "A faded work coat with practical front pockets."
+  },
+  "denim": {
+    "name": "Column Jean",
+    "color": "Deep indigo",
+    "category": "Denim",
+    "detail": "A wide, straight leg with a soft fade through the thigh and a full-length break.",
+    "price": 5400
+  },
+  "dusk-mesh-jersey": {
+    "name": "Dusk Mesh Jersey",
+    "color": "Deep purple",
+    "category": "Tees",
+    "price": 3900,
+    "detail": "An open mesh body keeps the shape of a training jersey."
+  },
+  "riverbank-shirt": {
+    "name": "Riverbank Shirt",
+    "color": "Sage / ivory",
+    "category": "Shirts",
+    "price": 4600,
+    "detail": "Fine vertical stripes run from shoulder to hem."
+  },
+  "riverside-short": {
+    "name": "Riverside Short",
+    "color": "Pale blue",
+    "category": "Bottoms",
+    "price": 3200,
+    "detail": "Light blue shorts with an easy gathered waist."
+  },
+  "boulevard-blazer": {
+    "name": "Boulevard Blazer",
+    "color": "Charcoal stripe",
+    "category": "Outerwear",
+    "price": 8900,
+    "detail": "Fine pinstripes follow the tailored lapels."
+  },
+  "tee": {
+    "name": "Weight Tee",
+    "color": "Bone",
+    "category": "Tees",
+    "detail": "An oversized everyday tee with a dropped shoulder and a substantial ribbed neckline.",
+    "price": 2800
+  },
+  "relay-football-tee": {
+    "name": "Relay Football Tee",
+    "color": "Field green",
+    "category": "Tees",
+    "price": 4400,
+    "detail": "Striped shoulders give this short sleeve jersey its field silhouette."
+  },
+  "relay-bowling-shirt": {
+    "name": "Relay Bowling Shirt",
+    "color": "Black / teal",
+    "category": "Shirts",
+    "price": 5200,
+    "detail": "Contrast front panels frame the placket of this bowling shirt."
+  },
+  "court-mesh-short": {
+    "name": "Court Mesh Short",
+    "color": "Burgundy",
+    "category": "Bottoms",
+    "price": 3800,
+    "detail": "Long basketball shorts with an athletic mesh surface."
+  },
+  "transit-puffer": {
+    "name": "Transit Puffer",
+    "color": "Ice blue",
+    "category": "Outerwear",
+    "price": 10500,
+    "detail": "Padded channels build volume into this cool blue jacket."
+  },
+  "studio-henley": {
+    "name": "Studio Henley",
+    "color": "Sand",
+    "category": "Tees",
+    "price": 3500,
+    "detail": "A short button placket finishes the soft collarless neck."
+  },
+  "arc-cardigan": {
+    "name": "Arc Cardigan",
+    "color": "Heather gray",
+    "category": "Knitwear",
+    "price": 5800,
+    "detail": "A button-front cardigan with a simple everyday silhouette."
+  },
+  "workshop-short": {
+    "name": "Workshop Short",
+    "color": "Khaki",
+    "category": "Bottoms",
+    "price": 4200,
+    "detail": "Utility pockets sit low on a loose short leg."
+  },
+  "westbank-vest": {
+    "name": "Westbank Vest",
+    "color": "Black",
+    "category": "Outerwear",
+    "price": 6200,
+    "detail": "A sleeveless quilted layer with a zip front."
+  },
+  "mirror-tank": {
+    "name": "Mirror Tank",
+    "color": "Charcoal",
+    "category": "Tees",
+    "price": 2400,
+    "detail": "A close-cut tank with ribbing and narrow shoulders."
+  },
+  "loft-crewneck": {
+    "name": "Loft Crewneck",
+    "color": "Oatmeal",
+    "category": "Knitwear",
+    "price": 6200,
+    "detail": "Raised cable lines give the front of this crewneck its texture."
+  },
+  "grid-pleat-skirt": {
+    "name": "Grid Pleat Skirt",
+    "color": "Charcoal plaid",
+    "category": "Bottoms",
+    "price": 4600,
+    "detail": "Knife pleats give movement to the charcoal check."
+  },
+  "field-liner": {
+    "name": "Field Liner",
+    "color": "Sage",
+    "category": "Outerwear",
+    "price": 7600,
+    "detail": "A lightweight quilted jacket in muted sage."
+  },
+  "halfstep-polo": {
+    "name": "Halfstep Polo",
+    "color": "Dusty rose",
+    "category": "Tees",
+    "price": 4600,
+    "detail": "A knit polo with a relaxed collar and short sleeves."
+  },
+  "nocturne-sweater": {
+    "name": "Nocturne Sweater",
+    "color": "Purple / black",
+    "category": "Knitwear",
+    "price": 5900,
+    "detail": "Wide stripes wrap a relaxed knit sweater."
+  },
+  "signal-wrap-skirt": {
+    "name": "Signal Wrap Skirt",
+    "color": "Black",
+    "category": "Bottoms",
+    "price": 4900,
+    "detail": "An overlapping front panel wraps this dark midi skirt."
+  },
+  "sundown-trucker": {
+    "name": "Sundown Trucker",
+    "color": "Rust",
+    "category": "Outerwear",
+    "price": 8300,
+    "detail": "Corduroy gives a cropped trucker shape a ridged surface."
+  },
+  "river-rugby": {
+    "name": "River Rugby",
+    "color": "Navy / orange",
+    "category": "Tees",
+    "price": 5200,
+    "detail": "Broad stripes sit beneath a folded rugby collar."
+  },
+  "track-quarter-zip": {
+    "name": "Track Quarter Zip",
+    "color": "Forest green",
+    "category": "Knitwear",
+    "price": 5500,
+    "detail": "A short front zip opens up the high fleece collar."
+  },
+  "district-jean": {
+    "name": "District Jean",
+    "color": "Light indigo",
+    "category": "Denim",
+    "price": 6800,
+    "detail": "Faded blue denim with distressed details through the leg."
+  },
+  "eastgate-anorak": {
+    "name": "Eastgate Anorak",
+    "color": "Cream / navy",
+    "category": "Outerwear",
+    "price": 7800,
+    "detail": "Two large color panels divide this pull-on anorak."
+  },
+  "afterimage-tee": {
+    "name": "Afterimage Tee",
+    "color": "Ink / white",
+    "category": "Tees",
+    "price": 3400,
+    "detail": "A white brushstroke graphic crosses the black front."
+  },
+  "gallery-vest": {
+    "name": "Gallery Vest",
+    "color": "Mustard",
+    "category": "Knitwear",
+    "price": 4200,
+    "detail": "A sleeveless diamond knit for layering over a plain shirt."
+  },
+  "forge-barrel-jean": {
+    "name": "Forge Barrel Jean",
+    "color": "Earth brown",
+    "category": "Denim",
+    "price": 7200,
+    "detail": "A curved leg narrows towards the ankle."
+  },
+  "club-varsity": {
+    "name": "Club Varsity",
+    "color": "Navy / cream",
+    "category": "Outerwear",
+    "price": 9800,
+    "detail": "Pale contrast sleeves frame the dark varsity body."
+  },
+  "laneway-thermal": {
+    "name": "Laneway Thermal",
+    "color": "Olive",
+    "category": "Tees",
+    "price": 3800,
+    "detail": "A waffle surface gives this long sleeve layer its texture."
+  },
+  "monsoon-pullover": {
+    "name": "Monsoon Pullover",
+    "color": "Teal",
+    "category": "Knitwear",
+    "price": 6100,
+    "detail": "A roomy teal hoodie with a clean pullover front."
+  },
+  "patchwork-jean": {
+    "name": "Patchwork Jean",
+    "color": "Mixed indigo",
+    "category": "Denim",
+    "price": 7900,
+    "detail": "Contrasting indigo panels divide the front of each leg."
+  },
+  "overpass-windbreaker": {
+    "name": "Overpass Windbreaker",
+    "color": "Silver gray",
+    "category": "Outerwear",
+    "price": 6900,
+    "detail": "A technical zip jacket in a reflective-looking gray shade."
+  }
+}
